@@ -1,0 +1,15 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: kubernetes-docker-service
+
+spec:
+  selector:
+    app: kubernetes-docker-app
+
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 80
+
+  type: NodePort
